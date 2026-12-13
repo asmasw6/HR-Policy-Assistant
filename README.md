@@ -31,7 +31,7 @@ A Retrieval-Augmented Generation (RAG) API that answers employee questions about
   "sources": [{ "source": "vacation-policy", "score": 0.49 }]
 }
 ```
-![Ask endpoint example]<img src="Capture.PNG" alt="Executive Overview" width="500">
+<img src="Capture.PNG" alt="Executive Overview" width="500">
 
 ## API endpoints
 
